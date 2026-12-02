@@ -135,20 +135,20 @@ M('lifecycle','Cycle de vie','Repère fabrication, transport, usage, maintenance
 /* Compléments SIN : interfaces, acquisition et communication */
 M('analogRead','Lire une entrée analogique','Acquiert une grandeur analogique et la convertit en valeur numérique.','input','gauge','number','Broche analogique',['ESP32 ADC','Arduino Uno']),
 M('digitalRead','Lire une entrée numérique','Lit un état logique sur une entrée configurée.','input','terminal','boolean','Broche GPIO',['Bouton','Contact']),
-M('i2c','Bus I²C','Configure une liaison série synchrone à deux fils.','system','plug','event','Adresse / fréquence',['Capteurs I²C','OLED']),
-M('spi','Bus SPI','Configure une liaison série synchrone maître-esclave.','system','plug','event','Fréquence / broches',['Écran SPI','Lecteur SD']),
+
+
 M('uart','Port série UART','Échange des données via TX/RX.','system','terminal','event','Débit (bauds)',['GPS','Module série']),
 M('pwm','Sortie PWM','Génère un signal modulé pour commander une charge compatible.','output','activity','number','Fréquence / rapport cyclique',['LED','Driver']),
 M('interrupt','Interruption matérielle','Déclenche un traitement sur un événement matériel.','trigger','zap','event','Broche / front'),
-M('debounce','Anti-rebond','Stabilise la lecture d’un bouton mécanique.','logic','filter','boolean','Durée (ms)'),
-M('hysteresis','Hystérésis','Évite les commutations répétées autour d’un seuil.','logic','activity','number','Seuil haut / bas'),
-M('pid','Régulation PID','Calcule une commande à partir de l’écart à une consigne.','logic','sliders','number','Coefficients Kp / Ki / Kd'),
+
+
+
 M('powerCalc','Calcul de puissance électrique','Calcule une puissance à partir de la tension et du courant.','logic','calculator','number','U × I',['INA219']),
 M('energyCalc','Calcul d’énergie','Estime une énergie consommée sur une durée.','logic','battery','number','Puissance / durée'),
 M('ble','Bluetooth Low Energy','Échange des données avec un périphérique BLE.','comms','radio','event','Service / caractéristique',['ESP32']),
-M('http','Requête HTTP','Envoie ou récupère une ressource sur un serveur.','comms','globe','text','URL / méthode',['Wi-Fi']),
-M('websocket','WebSocket','Maintient un canal de communication bidirectionnel.','comms','radio','event','Adresse serveur',['Wi-Fi']),
-M('ntp','Synchronisation NTP','Synchronise l’horloge du système via le réseau.','system','clock','event','Serveur NTP',['Wi-Fi']),
+
+
+
 M('ota','Mise à jour OTA','Prépare une mise à jour logicielle à distance.','system','upload','event','Source de mise à jour',['Wi-Fi']),
 M('deepSleep','Veille basse consommation','Place le système en veille selon une stratégie définie.','system','moon','event','Durée / réveil'),
 M('failsafe','Mode dégradé','Définit un état sûr en cas de défaut détecté.','system','shield','event','Comportement de repli'),
@@ -192,7 +192,7 @@ M('stakeholder','Parties prenantes','Identifie utilisateurs, exploitants, mainte
 M('usageScenario','Scénario d’usage','Décrit un contexte, un déclencheur, une séquence et un résultat attendu.','spec','book','text','Scénario'),
 M('acceptance','Critère d’acceptation','Définit une condition objective permettant de déclarer une fonction conforme.','spec','check','text','Seuil / tolérance'),
 M('budget','Enveloppe budgétaire','Suit le coût cible, le coût estimé et les écarts.','spec','calculator','number','Budget (€)'),
-M('schedule','Jalons et planning','Planifie les étapes, dépendances, revues et livrables du projet.','spec','calendar','text','Date / jalon'),
+M('milestonePlan','Jalons et planning','Planifie les étapes, dépendances, revues et livrables du projet.','spec','calendar','text','Date / jalon'),
 M('traceability','Traçabilité des exigences','Relie chaque exigence à une fonction, une solution et une preuve.','spec','file','text','Identifiant exigence'),
 M('environment','Conditions d’utilisation','Documente température, humidité, poussière, chocs et contraintes de site.','spec','thermo','text','Environnement'),
 M('safetyReq','Exigences de sécurité','Recense les situations dangereuses et les mesures de prévention attendues.','spec','shield','text','Danger / mesure'),
